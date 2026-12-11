@@ -4,151 +4,319 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ankit Gupta | Program &amp; Product Manager | IIT Mandi, Ex-Amazon</title>
-<meta name="description" content="Ankit Gupta: IIT Mandi graduate and ex-Amazon operations manager. Program management across operations, data and product at Amazon, Deccan AI and Urban Company.">
+<meta name="description" content="Ankit Gupta turns messy, people-heavy operations into systems that can be measured, automated and scaled. Program and Product Manager, IIT Mandi, ex-Amazon. Case studies, a PRD, frameworks and a working AI agent.">
 <style>
-  :root { --ink:#16202c; --muted:#5a6676; --line:#e3e7ec; --accent:#1f5eff; --bg:#ffffff; --soft:#f5f7fa; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
-  .wrap { max-width:860px; margin:0 auto; padding:56px 24px 72px; }
-  header h1 { font-size:2.4rem; margin:0 0 6px; letter-spacing:-0.02em; }
-  .tag { font-size:1.05rem; color:var(--accent); font-weight:600; margin:0 0 14px; }
-  .lead { font-size:1.08rem; color:var(--muted); max-width:700px; margin:0 0 20px; }
-  .links a { display:inline-block; margin:0 10px 8px 0; padding:8px 14px; border:1px solid var(--line); border-radius:8px; color:var(--ink); text-decoration:none; font-size:.95rem; }
-  .links a:hover { border-color:var(--accent); color:var(--accent); }
-  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin:36px 0 8px; }
-  .stat { background:var(--soft); border-radius:10px; padding:16px; }
-  .stat b { display:block; font-size:1.5rem; color:var(--accent); }
-  .stat span { font-size:.9rem; color:var(--muted); }
-  h2 { font-size:1.25rem; margin:48px 0 16px; padding-bottom:8px; border-bottom:1px solid var(--line); }
-  .role { margin:0 0 28px; }
-  .role-head { display:flex; justify-content:space-between; flex-wrap:wrap; gap:4px 16px; }
-  .role h3 { margin:0; font-size:1.08rem; }
-  .when { color:var(--muted); font-size:.92rem; }
-  .role ul { margin:8px 0 0; padding-left:20px; }
-  .role li { margin-bottom:6px; }
-  .skills { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
-  .skills div { background:var(--soft); border-radius:10px; padding:14px 16px; }
-  .skills b { display:block; margin-bottom:4px; font-size:.95rem; }
-  .skills p { margin:0; color:var(--muted); font-size:.92rem; }
-  .cases { display:grid; gap:18px; }
-  .case { border:1px solid var(--line); border-radius:12px; padding:20px 22px; }
-  .case .kicker { font-size:.78rem; text-transform:uppercase; letter-spacing:.08em; color:var(--accent); font-weight:700; }
-  .case h3 { margin:4px 0 10px; font-size:1.12rem; }
-  .case dl { margin:0; display:grid; grid-template-columns:90px 1fr; gap:6px 14px; font-size:.95rem; }
-  .case dt { color:var(--muted); font-weight:600; }
-  .case dd { margin:0; }
-  .intro { color:var(--muted); margin:-6px 0 18px; }
-  @media (max-width:560px){ .case dl{grid-template-columns:1fr;} .case dt{margin-top:6px;} }
-  footer { margin-top:56px; color:var(--muted); font-size:.88rem; }
-  @media (max-width:560px){ header h1{font-size:1.9rem;} .wrap{padding-top:36px;} }
+:root{--ink:#14181f;--muted:#5b6472;--line:#e4e1da;--bg:#fbfaf7;--card:#ffffff;--accent:#c2410c;--accent2:#0f5257;--soft:#f3efe7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:-.01em}
+a{color:var(--accent2)}
+nav{position:sticky;top:0;z-index:5;background:rgba(251,250,247,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .in{max-width:980px;margin:0 auto;padding:12px 24px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav b{font-family:Georgia,serif;margin-right:auto}
+nav a{color:var(--muted);text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+.hero{padding:72px 0 40px}
+.eyebrow{font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.hero h1{font-size:2.9rem;line-height:1.15;margin:12px 0 18px;max-width:820px}
+.hero p{font-size:1.12rem;color:var(--muted);max-width:720px;margin:0 0 14px}
+.cta a{display:inline-block;margin:10px 10px 0 0;padding:10px 16px;border-radius:8px;text-decoration:none;font-size:.95rem;border:1px solid var(--ink);color:var(--ink)}
+.cta a.primary{background:var(--ink);color:#fff}
+.looking{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.looking div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:.93rem}
+.looking b{display:block;color:var(--accent2)}
+section{padding:56px 0 8px}
+section>h2{font-size:2rem;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 28px;max-width:720px}
+.principles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.pr{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.pr .n{font-family:Georgia,serif;color:var(--accent);font-size:1.5rem}
+.pr h3{margin:4px 0 6px;font-size:1.08rem}
+.pr p{margin:0;color:var(--muted);font-size:.93rem}
+.cs{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:30px 32px;margin:0 0 28px}
+.cs .tags{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent2);font-weight:700}
+.cs h3{font-size:1.6rem;margin:6px 0 4px}
+.cs .one{color:var(--muted);margin:0 0 18px}
+.metrics{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}
+.metrics span{background:var(--soft);border-radius:8px;padding:8px 12px;font-size:.9rem}
+.metrics b{color:var(--accent);font-size:1.05rem;margin-right:4px}
+.cs h4{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:22px 0 6px}
+.cs p{margin:0 0 10px}
+.cs ol,.cs ul{margin:0;padding-left:20px}
+.cs li{margin-bottom:6px}
+.decision{border-left:3px solid var(--accent);padding:4px 0 4px 14px;margin:10px 0}
+.decision b{display:block}
+.learn{background:#fff7ed;border-radius:10px;padding:14px 16px;margin-top:18px}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;margin:14px 0 6px}
+.flow div{flex:1 1 120px;background:var(--soft);border:1px solid var(--line);padding:10px 12px;font-size:.86rem;position:relative;margin:0 14px 10px 0;border-radius:8px}
+.flow div b{display:block;font-size:.9rem;color:var(--accent2)}
+.flow div:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);color:var(--accent);font-weight:700}
+.prd{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.prd .head{background:var(--accent2);color:#fff;padding:22px 28px}
+.prd .head h3{margin:0;font-size:1.5rem}
+.prd .head p{margin:4px 0 0;color:#cfe3e4;font-size:.92rem}
+.prd .body{padding:8px 28px 26px}
+.prd .row{display:grid;grid-template-columns:170px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.prd .row:last-child{border-bottom:0}
+.prd .row>b{color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;padding-top:2px}
+.prd ul{margin:0;padding-left:18px}
+.prd table{width:100%;border-collapse:collapse;font-size:.9rem}
+.prd td,.prd th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+.prd th{color:var(--muted);font-weight:600}
+.arts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.art{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+.art h3{margin:0 0 6px;font-size:1.12rem}
+.art p{color:var(--muted);font-size:.93rem;margin:0 0 10px}
+.art table{width:100%;border-collapse:collapse;font-size:.86rem}
+.art td,.art th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
+.art th{color:var(--muted);font-weight:600}
+.notes article{border-top:1px solid var(--line);padding:20px 0}
+.notes h3{margin:0 0 6px;font-size:1.25rem}
+.notes p{margin:0;color:#2b313b;max-width:760px}
+.tl{display:grid;gap:10px}
+.tl div{display:grid;grid-template-columns:160px 1fr;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tl span{color:var(--muted);font-size:.9rem}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.tools span{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:5px 12px;font-size:.88rem}
+footer{padding:56px 0 64px;color:var(--muted);font-size:.9rem}
+.contact{background:var(--ink);color:#fff;border-radius:16px;padding:32px;margin-top:56px}
+.contact h2{margin:0 0 8px;font-size:1.7rem}
+.contact p{color:#c9ced6;margin:0 0 6px}
+.contact a{color:#fff}
+@media(max-width:620px){.hero h1{font-size:2.1rem}.cs{padding:22px 20px}.tl div,.prd .row{grid-template-columns:1fr;gap:2px}nav a{font-size:.85rem}}
 </style>
 </head>
 <body>
+<nav><div class="in"><b>Ankit Gupta</b><a href="#how">How I work</a><a href="#work">Case studies</a><a href="#prd">PRD</a><a href="#build">What I build</a><a href="#artifacts">Frameworks</a><a href="#notes">Notes</a><a href="#contact">Contact</a></div></nav>
+
 <div class="wrap">
-  <header>
-    <h1>Ankit Gupta</h1>
-    <p class="tag">IIT Mandi &nbsp;|&nbsp; Ex-Amazon &nbsp;|&nbsp; Program Manager &nbsp;|&nbsp; Product Manager</p>
-    <p class="lead">I turn messy operations into measurable systems. Over 4 years at Amazon, Deccan AI and Urban Company I have led programs across operations, data and product: scaling catalogs, redesigning supply funnels and building quality frameworks, working hands-on in SQL and Python alongside Product, ML and Sales teams. I am looking for Program Management and Product Management roles, and I am building toward forward deployed work: shipping software that solves a customer's real problem.</p>
-    <div class="links">
-      <a href="https://www.linkedin.com/in/ankit-gupta-a98856178/">LinkedIn</a>
-      <a href="https://github.com/AnkitGuptaiit">GitHub</a>
-      <a href="mailto:ankit3000gupta@gmail.com">ankit3000gupta@gmail.com</a>
+<header class="hero">
+  <div class="eyebrow">IIT Mandi &middot; Ex-Amazon &middot; Program &amp; Product Manager</div>
+  <h1>I take messy, people-heavy operations and turn them into systems that can be measured, automated and scaled.</h1>
+  <p>My work lives where operations, data and product meet: service partners in the field, freelancers in a funnel, associates on a quality floor. I go to the people doing the work, write down the rules they actually follow, and then build the dashboards, workflows and code that make those rules scale. I write the SQL and Python myself.</p>
+  <div class="cta">
+    <a class="primary" href="#work">Read the case studies</a>
+    <a href="https://www.linkedin.com/in/ankit-gupta-a98856178/">LinkedIn</a>
+    <a href="https://github.com/AnkitGuptaiit">GitHub</a>
+  </div>
+  <div class="looking">
+    <div><b>Looking for</b>Program Manager and Product Manager roles, remote or abroad</div>
+    <div><b>Strongest in</b>Marketplaces, supply and partner operations, quality systems, internal tools</div>
+    <div><b>Building toward</b>Forward deployed work: shipping software against a customer's real problem</div>
+  </div>
+</header>
+
+<section id="how">
+  <h2>How I work</h2>
+  <p class="sub">Four habits that show up in every story below.</p>
+  <div class="principles">
+    <div class="pr"><div class="n">01</div><h3>Define the metric before the fix</h3><p>Arguments about quality stop once everyone counts a defect the same way. Agreeing on the definition is the first deliverable, not a formality.</p></div>
+    <div class="pr"><div class="n">02</div><h3>Go to the people doing the work</h3><p>The best workflow fixes I've shipped came from partners and associates on the ground, not from a conference room.</p></div>
+    <div class="pr"><div class="n">03</div><h3>Turn judgement into logic</h3><p>Good reviewers carry rules in their heads. Writing those rules down precisely is what lets Product and ML automate them.</p></div>
+    <div class="pr"><div class="n">04</div><h3>Automate the repeatable</h3><p>If a report takes two hours every week, it should be a script, and the hours should go to coaching.</p></div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>Case studies</h2>
+  <p class="sub">Three programs, each told as the problem, how I approached it, the calls I made, what happened, and what I'd carry forward. Every number is real.</p>
+
+  <article class="cs">
+    <div class="tags">Program + Product &middot; Urban Company &middot; 2026</div>
+    <h3>Making almost every appliance repair quotable</h3>
+    <p class="one">A home-services marketplace's spare-parts rate card covered a sliver of real jobs. In three months it grew to cover nearly all of them, and got wired into ordering.</p>
+    <div class="metrics"><span><b>450 → 12,000+</b>parts</span><span><b>~95%</b>of appliance models covered</span><span><b>450+</b>partners heard in focus groups</span><span><b>3</b>months</span></div>
+    <h4>The problem</h4>
+    <p>Appliance repair runs on thousands of model-specific parts, but the rate card listed 450. Most real jobs fell outside it. That gap leaks everywhere: partners improvise quotes, customers can't trust the price, and nobody can stock or order parts cleanly because the catalog doesn't describe what's actually needed.</p>
+    <h4>Approach</h4>
+    <ol>
+      <li><b>Frame the goal as coverage.</b> Success meant "share of appliance models we can quote," which kept every addition tied to jobs partners actually see.</li>
+      <li><b>Validate with the people who know the parts.</b> Technical checks and alignment with trainers before anything went live.</li>
+      <li><b>Close the loop with the field.</b> Partner feedback fed corrections straight back into the catalog.</li>
+      <li><b>Connect the catalog to fulfilment.</b> Every part variant mapped to an inventory SKU so a dark store could ship it.</li>
+    </ol>
+    <div class="flow">
+      <div><b>Customer</b>accepts the estimate</div>
+      <div><b>Partner</b>picks the part</div>
+      <div><b>Variant</b>maps to inventory SKU</div>
+      <div><b>Dark store</b>order placed automatically</div>
     </div>
-  </header>
+    <h4>Calls I made</h4>
+    <div class="decision"><b>Coverage over count.</b>A big SKU number is easy to hit with the wrong parts. Coverage of real models is what makes a quote possible.</div>
+    <div class="decision"><b>Design SOPs with partners, not for them.</b>Focus groups turned partners' escalations into workflows they'd actually follow.</div>
+    <h4>What happened</h4>
+    <p>The catalog grew to 12,000+ parts covering about 95% of existing appliance models, connected to automated dark-store ordering. The partner conversations kept producing fixes, so the follow-on work moved into the product: better rate card search and image zoom, audit ticketing, and per-job visibility of spare orders, all tracked on dashboards with RCA.</p>
+    <div class="learn"><b>What I'd carry forward:</b> a catalog is only as useful as the workflow it plugs into. The real value came from connecting parts to ordering and to the partner app.</div>
+  </article>
 
-  <section class="stats">
-    <div class="stat"><b>450 → 12,000+</b><span>spare-parts SKUs in a 3-month rate card revamp</span></div>
-    <div class="stat"><b>+100%</b><span>throughput on a 50K+ freelancer supply funnel</span></div>
-    <div class="stat"><b>49–59%</b><span>reduction in quality defects at Amazon</span></div>
-    <div class="stat"><b>95%</b><span>accuracy on automated profile screening</span></div>
-  </section>
+  <article class="cs">
+    <div class="tags">Product + Data &middot; Deccan AI &middot; 2025</div>
+    <h3>Doubling how many experts make it from sign-up to a client project</h3>
+    <p class="one">An AI company needed the right freelance experts on client projects fast. I ran the supply funnel and worked with Product and ML to automate its bottleneck.</p>
+    <div class="metrics"><span><b>2×</b>funnel throughput</span><span><b>95%</b>screening accuracy</span><span><b>50K+</b>freelancers in funnel</span><span><b>1.1M+</b>user database mapped</span></div>
+    <h4>The problem</h4>
+    <p>Clients want the right experts now. The funnel from sign-up to deployment had to move far more people through screening and evaluation without letting quality slip, and Sales needed to know what supply existed before promising it.</p>
+    <div class="flow">
+      <div><b>Leads</b>50K+ qualified</div>
+      <div><b>Screening</b>automated logic</div>
+      <div><b>Evaluation</b>skills check</div>
+      <div><b>Deployment</b>onto client work</div>
+    </div>
+    <h4>Approach</h4>
+    <ol>
+      <li><b>Find where people drop.</b> Stage-by-stage conversion analysis, with dashboards everyone could see.</li>
+      <li><b>Write the rules down.</b> Explicit qualification logic for each stage, so "good candidate" meant the same thing to everyone.</li>
+      <li><b>Automate with Product and ML.</b> Turned those business rules into logic a system could apply to profiles.</li>
+      <li><b>Give Sales a supply map.</b> Segmented the full user base by talent and capability so client conversations started from real data.</li>
+    </ol>
+    <h4>Calls I made</h4>
+    <div class="decision"><b>Make criteria explicit before automating.</b>Automation only works when the rule is precise enough to test, which is also why accuracy could be measured honestly.</div>
+    <div class="decision"><b>Fix the workflow, not just the top of the funnel.</b>Throughput doubled from redesigning how people moved through stages, not from pouring in more leads.</div>
+    <h4>What happened</h4>
+    <p>Throughput more than doubled, automated screening hit 95% accuracy against the criteria, and Sales walked into client discussions knowing what supply they could deploy.</p>
+    <div class="learn"><b>What I'd carry forward:</b> most of the "AI" work was translation. Writing down what good reviewers already know is the step that unlocks scale.</div>
+  </article>
 
-  <h2>Program Management</h2>
-  <p class="intro">Driving cross-functional programs from messy starting points to measurable outcomes.</p>
-  <div class="cases">
-    <div class="case"><div class="kicker">Program management · Amazon</div><h3>Quality turnaround across 4 operations workstreams</h3><dl>
-      <dt>Problem</dt><dd>Four workstreams (AS, ISSE, ET Mis-triage, ET Session) with 20+ associates needed consistent ways to measure and improve quality.</dd>
-      <dt>What I did</dt><dd>Built quality measurement frameworks with cross-functional teams: defect/opportunity logic, KPI benchmarks, audit mechanisms and dashboards. Ran performance reviews, coaching and calibrations against them.</dd>
-      <dt>Result</dt><dd>ISSE DPKO down 57% (126 → 54), ET Mis-triage down 49% (6.13% → 3.12%), AS DPKO down 59% (61 → 25).</dd></dl></div>
-    <div class="case"><div class="kicker">Program management · Urban Company</div><h3>Spare-parts rate card revamp in 3 months</h3><dl>
-      <dt>Problem</dt><dd>The rate card covered only 450 spare parts, far short of the appliance models partners actually service.</dd>
-      <dt>What I did</dt><dd>Led cross-functional execution with technical validation, trainer alignment and partner feedback; aligned spare-part variants with inventory SKUs for dark-store readiness; designed SOPs from focus groups with 450+ service partners.</dd>
-      <dt>Result</dt><dd>Catalog scaled from 450 to 12,000+ SKUs, covering about 95% of existing appliance models, and set up automated order placement after estimate acceptance.</dd></dl></div>
+  <article class="cs">
+    <div class="tags">Program &middot; Amazon &middot; 2022–2024</div>
+    <h3>Halving defects by first agreeing what a defect is</h3>
+    <p class="one">One team, four workstreams, 20+ associates, and quality that had to improve and be proven. I built the measurement system the team ran on.</p>
+    <div class="metrics"><span><b>−57%</b>ISSE defects (126 → 54)</span><span><b>−49%</b>mis-triage (6.13% → 3.12%)</span><span><b>−59%</b>AS defects (61 → 25)</span><span><b>9+ hrs</b>manager time freed weekly</span></div>
+    <h4>The problem</h4>
+    <p>Without a shared definition of a defect, every coaching conversation turns into a debate about the number. Managers were also spending hours each week assembling reports instead of coaching.</p>
+    <h4>Approach</h4>
+    <ol>
+      <li><b>Define.</b> Agreed defect and opportunity logic and KPI benchmarks with cross-functional teams.</li>
+      <li><b>Measure.</b> Audits and dashboards so every associate and workstream was seen the same way.</li>
+      <li><b>Improve.</b> Reviews, coaching, calibration and improvement plans driven by those numbers.</li>
+      <li><b>Automate.</b> A Python pipeline for leadership reporting, from 2 hours to under 30 minutes.</li>
+    </ol>
+    <h4>Calls I made</h4>
+    <div class="decision"><b>Build the measuring stick before chasing the number.</b>Gains came after definitions, audits and dashboards were in place, so every gain was defensible.</div>
+    <div class="decision"><b>Buy back manager time.</b>Automating the weekly report freed 9+ hours a week for the work that actually moves quality.</div>
+    <h4>What happened</h4>
+    <p>Defects fell by roughly half or more in three workstreams, and I co-developed a manager hub with the Learning Experience team so the practices outlived any one manager.</p>
+    <div class="learn"><b>What I'd carry forward:</b> a quality program is a measurement program first. Once the team trusts the numbers, coaching becomes specific and improvement compounds.</div>
+  </article>
+</section>
+
+<section id="prd">
+  <h2>A PRD, written after the fact</h2>
+  <p class="sub">How I'd write up the spare-part ordering flow as a one-page product spec. A reconstruction for this portfolio, showing how I think about requirements, not an internal document.</p>
+  <div class="prd">
+    <div class="head"><h3>Auto-ordering spare parts after a customer accepts an estimate</h3><p>One-pager &middot; Partner app + dark-store fulfilment</p></div>
+    <div class="body">
+      <div class="row"><b>Problem</b><div>When a repair needs a part, the partner has to find it, price it and get it. If the part isn't in the catalog, or isn't linked to stock, the job stalls, the customer waits, and pricing drifts from job to job.</div></div>
+      <div class="row"><b>Users</b><div><ul><li><b>Service partner:</b> needs to find the right part for this exact model and get it without chasing anyone.</li><li><b>Customer:</b> needs a clear, consistent price before agreeing to the repair.</li><li><b>Dark-store team:</b> needs orders that name an exact stock item.</li></ul></div></div>
+      <div class="row"><b>Goal</b><div>Once the customer accepts the estimate and the partner picks a part, the order reaches the dark store with no manual step.</div></div>
+      <div class="row"><b>Flow</b><div><div class="flow" style="margin:0"><div><b>1</b>Partner searches the rate card by model</div><div><b>2</b>Selects the part variant</div><div><b>3</b>Customer accepts the estimate</div><div><b>4</b>Variant resolves to an inventory SKU</div><div><b>5</b>Order created at the dark store</div></div></div></div>
+      <div class="row"><b>Requirements</b><div><table>
+        <tr><th>Must</th><td>Every catalog variant maps to exactly one inventory SKU; search by appliance model; image zoom so partners can confirm the part visually; order status visible at job level.</td></tr>
+        <tr><th>Should</th><td>Audit ticket when a partner reports a wrong part or price.</td></tr>
+        <tr><th>Not now</th><td>Dynamic pricing; partner-to-partner part transfers.</td></tr>
+      </table></div></div>
+      <div class="row"><b>Success metrics</b><div><ul><li>Share of appliance models with a quotable part (coverage)</li><li>Share of part-needed jobs where the order is created automatically</li><li>Partner escalations about parts, trending down</li></ul></div></div>
+      <div class="row"><b>Risks</b><div><ul><li>Wrong variant-to-SKU mapping ships the wrong part: validate with trainers, monitor audit tickets.</li><li>Partners bypass the flow if search is slow or unclear: test with partner focus groups before rollout.</li></ul></div></div>
+      <div class="row"><b>Rollout</b><div>Catalog and mapping first, then SOPs co-written with partners, then app fixes driven by what partners report.</div></div>
+    </div>
   </div>
+</section>
 
-  <h2>Product Management</h2>
-  <p class="intro">Turning business and user problems into requirements, logic and shipped improvements.</p>
-  <div class="cases">
-    <div class="case"><div class="kicker">Product · Deccan AI</div><h3>Automating freelancer screening with Product and ML</h3><dl>
-      <dt>Problem</dt><dd>A 50K+ lead-qualified freelancer funnel depended on screening rules that had to scale with demand.</dd>
-      <dt>What I did</dt><dd>Translated business criteria into qualification logic with Product and ML teams, analyzed conversion across screening, evaluation and deployment, and redesigned the workflow. Built 25+ dashboards and 50+ SQL/NoSQL queries for visibility.</dd>
-      <dt>Result</dt><dd>95% qualification accuracy on automated screening and funnel throughput up 100%+.</dd></dl></div>
-    <div class="case"><div class="kicker">Product · Urban Company</div><h3>Partner-facing app and operations improvements</h3><dl>
-      <dt>Problem</dt><dd>Service partners raised escalations about finding parts and tracking spare orders.</dd>
-      <dt>What I did</dt><dd>Turned partner escalations into product changes: rate card search and image zoom, manual audit ticketing and job-level spare-order visibility; built SQL dashboards for monitoring and RCA.</dd>
-      <dt>Result</dt><dd>Standardized workflows for partners and data-backed monitoring of the changes.</dd></dl></div>
+<section id="build">
+  <h2>What I build</h2>
+  <p class="sub">Toward forward deployed work: small, real tools for problems I actually have.</p>
+  <article class="cs">
+    <div class="tags">Python &middot; LLM agent &middot; 2026</div>
+    <h3>job-search-agent: an agent that finds roles worth applying to, and explains why</h3>
+    <p class="one">Built to run my own search for program, product and deployment roles. Instead of scanning dozens of career pages, I review one ranked shortlist.</p>
+    <div class="flow">
+      <div><b>Fetch</b>Greenhouse, Lever, Ashby APIs</div>
+      <div><b>Filter + score</b>1–5, with reasons</div>
+      <div><b>Track</b>dedupe into a sheet</div>
+      <div><b>Tailor</b>Claude drafts, then fact check</div>
+      <div><b>Human</b>reviews and applies</div>
+    </div>
+    <h4>Design decisions</h4>
+    <div class="decision"><b>Public ATS APIs, not scraping.</b>Stable JSON, no login, no terms-of-service risk, one request per company board.</div>
+    <div class="decision"><b>Rules before the LLM.</b>Scoring is cheap, deterministic and testable, and every point comes with a reason a person can audit.</div>
+    <div class="decision"><b>Every LLM draft is fact-checked.</b>The model only sees a fact bank; any number or claim not in it marks the draft "Needs review". Invented achievements are the main failure mode of AI-written applications.</div>
+    <div class="decision"><b>One broken source never stops a run.</b>Errors are collected and reported at the end while the rest of the list keeps going.</div>
+    <div class="learn"><b>Why it matters for the roles I want:</b> it's the Deccan AI screening pattern written as code: make the criteria explicit, automate them, and keep a human where judgement matters.</div>
+  </article>
+</section>
+
+<section id="artifacts">
+  <h2>Frameworks I reuse</h2>
+  <p class="sub">The tools behind the stories, in a form you could pick up and use.</p>
+  <div class="arts">
+    <div class="art">
+      <h3>The quality loop</h3>
+      <p>Define, measure, then improve. In that order.</p>
+      <table>
+        <tr><th>Step</th><th>Output</th></tr>
+        <tr><td>Define</td><td>What counts as a defect and as an opportunity, agreed across teams</td></tr>
+        <tr><td>Benchmark</td><td>Target per workstream</td></tr>
+        <tr><td>Audit</td><td>Sampling everyone trusts</td></tr>
+        <tr><td>Show</td><td>Dashboards per person and workstream</td></tr>
+        <tr><td>Calibrate</td><td>Reviewers score the same way</td></tr>
+        <tr><td>Coach</td><td>Plans tied to the data</td></tr>
+      </table>
+    </div>
+    <div class="art">
+      <h3>Funnel diagnosis checklist</h3>
+      <p>Five questions I ask of any supply or conversion funnel.</p>
+      <table>
+        <tr><th>Question</th><th>Tool</th></tr>
+        <tr><td>Where do people drop, stage by stage?</td><td>SQL conversion queries</td></tr>
+        <tr><td>Are the rules for each stage written down?</td><td>Qualification spec</td></tr>
+        <tr><td>Which rules can a system apply?</td><td>Automation with Product/ML</td></tr>
+        <tr><td>Is accuracy measured against the rules?</td><td>Accuracy checks</td></tr>
+        <tr><td>Can everyone see it daily?</td><td>Dashboards</td></tr>
+      </table>
+    </div>
+    <div class="art">
+      <h3>Field-to-SOP method</h3>
+      <p>Turning frontline complaints into standard work and product fixes.</p>
+      <table>
+        <tr><th>Step</th><th>What happens</th></tr>
+        <tr><td>Listen</td><td>Focus groups with the people doing the work</td></tr>
+        <tr><td>Cluster</td><td>Group escalations into recurring themes</td></tr>
+        <tr><td>Standardize</td><td>An SOP for each recurring case</td></tr>
+        <tr><td>Productize</td><td>An app change where a rule isn't enough</td></tr>
+        <tr><td>Monitor</td><td>Dashboards and RCA</td></tr>
+      </table>
+    </div>
   </div>
+</section>
 
-  <h2>Building toward Forward Deployed Engineering</h2>
-  <p class="intro">Writing the code myself when a problem calls for it.</p>
-  <div class="cases">
-    <div class="case"><div class="kicker">Builder · personal project</div><h3>job-search-agent: an agentic job search pipeline</h3><dl>
-      <dt>Problem</dt><dd>Scanning dozens of career pages by hand is slow, and AI-written applications tend to invent achievements.</dd>
-      <dt>What I did</dt><dd>Built a Python pipeline that pulls jobs from public Greenhouse, Lever and Ashby APIs, scores them with rule-based, explainable reasons, and drafts tailored material with Claude behind a fact check against a fact bank. A person submits every application.</dd>
-      <dt>Result</dt><dd>One ranked shortlist to review instead of dozens of boards, with every score and claim auditable.</dd></dl></div>
-    <div class="case"><div class="kicker">Builder · Amazon</div><h3>Python automation for leadership reporting</h3><dl>
-      <dt>Problem</dt><dd>Weekly leadership reporting across 10 operational metrics took about 2 hours each time.</dd>
-      <dt>What I did</dt><dd>Automated the reporting in Python and co-developed the CXQO Manager Hub with the Learning Experience team.</dd>
-      <dt>Result</dt><dd>Reporting time cut to 25–30 minutes, saving 9+ manager-hours per week.</dd></dl></div>
+<section id="notes" class="notes">
+  <h2>Notes</h2>
+  <p class="sub">Short takes from the work.</p>
+  <article><h3>A big SKU number is a vanity metric</h3><p>When we rebuilt the spare-parts catalog, the number that mattered wasn't 12,000 parts. It was that about 95% of appliance models became quotable. Pick the metric that describes the user's job, and the right work follows.</p></article>
+  <article><h3>Automation is mostly translation</h3><p>Automating freelancer screening was less about models and more about writing down what a good reviewer already knows, precisely enough to test. The accuracy number only means something because the criteria were explicit.</p></article>
+  <article><h3>Let the AI draft, let the human decide</h3><p>My job-search agent drafts tailored material but never submits on its own, and any claim not in my fact bank gets flagged. Useful AI in operations looks like this: it does the reading and the first draft, and a person stays accountable for the decision.</p></article>
+</section>
+
+<section id="path">
+  <h2>Path</h2>
+  <div class="tl">
+    <div><span>2026 – now</span><p style="margin:0"><b>Urban Company</b> &middot; Senior Manager. Partner operations, spare parts and dark stores.</p></div>
+    <div><span>2025 – 2026</span><p style="margin:0"><b>Deccan AI</b> &middot; Project Manager. Expert supply for AI projects.</p></div>
+    <div><span>2022 – 2024</span><p style="margin:0"><b>Amazon</b> &middot; Team Manager, Operations. Quality programs across four workstreams.</p></div>
+    <div><span>2018 – 2022</span><p style="margin:0"><b>Indian Institute of Technology (IIT) Mandi</b> &middot; Six Sigma Yellow Belt.</p></div>
   </div>
+  <h3 style="margin:32px 0 12px">Toolkit</h3>
+  <div class="tools"><span>SQL</span><span>Python (Pandas, NumPy)</span><span>NoSQL</span><span>Apps Script</span><span>Metabase</span><span>Mixpanel</span><span>Tableau</span><span>KPI design</span><span>Root cause analysis</span><span>Funnel analytics</span><span>Forecasting</span><span>PRDs and SOPs</span></div>
+</section>
 
-  <h2>Experience</h2>
-
-  <div class="role">
-    <div class="role-head"><h3>Senior Manager, Urban Company &middot; Gurugram</h3><span class="when">Feb 2026 – Present</span></div>
-    <ul>
-      <li>Led a 3-month spare-parts rate card revamp, scaling the catalog from 450 to 12,000+ SKUs and covering about 95% of existing appliance models through cross-functional execution, technical validation, trainer alignment and partner feedback.</li>
-      <li>Coordinated dark-store readiness by aligning spare-part variants with inventory SKUs, supporting automated order placement after customer estimate acceptance and partner part selection.</li>
-      <li>Designed dark-store SOPs and led focus group discussions with 450+ service partners, turning feedback and escalations into standardized workflows.</li>
-      <li>Drove app and operational improvements across partner escalations, rate card search and image zoom, manual audit ticketing and job-level spare-order visibility; built SQL queries and dashboards for performance monitoring and RCA.</li>
-    </ul>
-  </div>
-
-  <div class="role">
-    <div class="role-head"><h3>Project Manager, Deccan AI &middot; Hyderabad</h3><span class="when">Feb 2025 – Feb 2026</span></div>
-    <ul>
-      <li>Analyzed a 1.1M+ user database to identify talent segments and workforce capabilities, giving Sales teams supply insights for client discussions and deployment planning.</li>
-      <li>Managed supply operations for a 50K+ lead-qualified freelancer funnel, setting qualification logic and workflows across screening, evaluation and deployment.</li>
-      <li>Partnered with Product and ML teams to automate profile screening, translating business criteria into qualification logic that achieved 95% accuracy.</li>
-      <li>Improved funnel throughput by 100%+ through conversion analysis and workflow redesign; built 25+ dashboards and 50+ SQL/NoSQL queries for funnel visibility, supply planning and Sales insights.</li>
-    </ul>
-  </div>
-
-  <div class="role">
-    <div class="role-head"><h3>Team Manager – Operations, Amazon &middot; Hyderabad</h3><span class="when">Jul 2022 – Aug 2024</span></div>
-    <ul>
-      <li>Managed 20+ associates across 4 workstreams (AS, ISSE, ET Mis-triage, ET Session), driving performance reviews, coaching, calibrations and operational rigor.</li>
-      <li>Established quality measurement frameworks for AS and ISSE: defect/opportunity logic, KPI benchmarks, audit mechanisms and dashboards with cross-functional teams.</li>
-      <li>Cut ISSE DPKO by 57% (126 → 54), ET Mis-triage by 49% (6.13% → 3.12%) and AS DPKO by 59% (61 → 25).</li>
-      <li>Automated leadership reporting with Python across 10 operational metrics, cutting reporting time from 2 hours to 25–30 minutes and saving 9+ manager-hours per week; co-developed the CXQO Manager Hub with the Learning Experience team.</li>
-    </ul>
-  </div>
-
-  <h2>Skills</h2>
-  <div class="skills">
-    <div><b>Technical</b><p>SQL (Advanced), Python (Pandas, NumPy), NoSQL, Advanced Excel, Google Apps Script</p></div>
-    <div><b>BI &amp; Visualization</b><p>Mixpanel, Metabase, Tableau, Google Sheets</p></div>
-    <div><b>Analytics</b><p>Dashboards, KPI design, root cause analysis, funnel analytics, forecasting, data quality, process improvement</p></div>
-    <div><b>Program &amp; Business</b><p>Program and project management, requirement gathering, stakeholder management, cross-functional collaboration</p></div>
-  </div>
-
-  <h2>Education &amp; Certification</h2>
-  <div class="role">
-    <div class="role-head"><h3>Indian Institute of Technology (IIT) Mandi</h3><span class="when">Aug 2018 – Jun 2022</span></div>
-    <p class="when" style="margin:6px 0 0">CGPA 7.52 / 10 &nbsp;&middot;&nbsp; Six Sigma Yellow Belt</p>
-  </div>
-
-  <footer>&copy; 2026 Ankit Gupta</footer>
+<div class="contact" id="contact">
+  <h2>Let's talk</h2>
+  <p>Open to Program Manager and Product Manager roles, remote or abroad.</p>
+  <p><a href="mailto:ankit3000gupta@gmail.com">ankit3000gupta@gmail.com</a> &nbsp;&middot;&nbsp; <a href="https://www.linkedin.com/in/ankit-gupta-a98856178/">LinkedIn</a> &nbsp;&middot;&nbsp; <a href="https://github.com/AnkitGuptaiit">GitHub</a></p>
 </div>
+</div>
+<footer><div class="wrap">&copy; 2026 Ankit Gupta</div></footer>
 </body>
 </html>
