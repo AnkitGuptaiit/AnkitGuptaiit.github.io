@@ -89,7 +89,7 @@ footer{padding:56px 0 64px;color:var(--muted);font-size:.9rem}
 </style>
 </head>
 <body>
-<nav><div class="in"><b>Ankit Gupta</b><a href="#how">How I work</a><a href="#work">Case studies</a><a href="#prd">PRD</a><a href="#build">DealSathi</a><a href="#artifacts">Frameworks</a><a href="#notes">Notes</a><a href="#contact">Contact</a></div></nav>
+<nav><div class="in"><b>Ankit Gupta</b><a href="#how">How I work</a><a href="#build">DealSathi</a><a href="#work">Case studies</a><a href="#prd">PRD</a><a href="#artifacts">Frameworks</a><a href="#notes">Notes</a><a href="#contact">Contact</a></div></nav>
 
 <div class="wrap">
 <header class="hero">
@@ -118,6 +118,64 @@ footer{padding:56px 0 64px;color:var(--muted);font-size:.9rem}
     <div class="pr"><div class="n">03</div><h3>Turn judgement into logic</h3><p>Good reviewers carry rules in their heads. Writing those rules down precisely is what lets Product and ML automate them.</p></div>
     <div class="pr"><div class="n">04</div><h3>Automate the repeatable</h3><p>If a report takes two hours every week, it should be a script, and the hours should go to coaching.</p></div>
   </div>
+</section>
+
+<section id="build">
+  <h2>What I build</h2>
+  <p class="sub">Products I design, build and ship myself, toward forward deployed work.</p>
+  <article class="cs" style="border:2px solid var(--accent)">
+    <div class="tags">Flagship &middot; My AI startup &middot; Live, in progress</div>
+    <h3>DealSathi: one search, every store's price</h3>
+    <p class="one">An AI shopping friend for Indian shoppers. Type a product and it lines up the price of the same item at Amazon, Flipkart, Croma and Reliance Digital, cheapest first, with buying advice in plain words when you need it.</p>
+    <div class="cta" style="margin:0 0 20px"><a class="primary" href="https://dealsathi.vercel.app">Try it live</a><a href="https://github.com/AnkitGuptaiit/dealsathi">Code on GitHub</a></div>
+    <h4>The problem</h4>
+    <p>Before a big purchase, Indian shoppers check three to five apps and still can't tell what they'll really pay. Sticker prices differ by store, bank offers and coupons change daily, and sale events blur what a "discount" means. Existing tools show price charts and lists, then leave the decision to the shopper.</p>
+    <h4>Who it's for</h4>
+    <ul>
+      <li><b>The deal-hunting student</b> buying a first laptop or phone on a tight budget.</li>
+      <li><b>The young professional</b> with two or three cards and no time, who wants one answer.</li>
+      <li><b>The family buyer</b> choosing a TV or fridge, who needs trust more than specs.</li>
+    </ul>
+    <div class="flow">
+      <div><b>Type</b>a product</div>
+      <div><b>Extension</b>reads each store in your browser</div>
+      <div><b>Match</b>the same item across stores</div>
+      <div><b>Rank</b>cheapest first</div>
+      <div><b>Buy</b>one tap to the store</div>
+    </div>
+    <h4>Product decisions</h4>
+    <div class="decision"><b>Start chat-first, then put compare up front.</b>The first build was a chat assistant: ask in plain words ("best phone under &#8377;20k for camera") and get two to four picks, each with why it fits and one downside. Comparing one exact item across stores is the job people repeat most, so it now leads the page, with chat kept for buying advice.</div>
+    <div class="decision"><b>Read prices in the user's browser, not on a server.</b>Stores don't share prices with other websites, and scraping them from a server breaks their terms and gets blocked. A small extension reads the pages the shopper could open anyway, and nothing is sent to DealSathi's server. The cost is a two-minute install on desktop, so a Google Shopping fallback (via SerpApi) and the chat advice cover everyone else.</div>
+    <div class="decision"><b>Never show a price it didn't fetch.</b>A wrong price destroys trust faster than a missing one, so every price must come from a real result for that store.</div>
+    <div class="decision"><b>Stay free for shoppers.</b>Revenue comes from affiliate commission when someone buys through a store button. The shopper pays nothing extra, and the incentive stays the same as theirs: send them to the cheapest real price.</div>
+    <h4>How I'll know it works</h4>
+    <p>The plan sets the bar before launch: a fixed test set of shopping questions graded by a person for correct, current, in-budget answers; the share of searches that click out to a store; week-4 retention; and a north-star of total money users save. No numbers yet, as it's just launched.</p>
+    <h4>What's next</h4>
+    <ul>
+      <li>Real price after card offers, plus a buy-now-or-wait verdict and price-drop alerts.</li>
+      <li>Review summaries across stores, and saved cards so answers name the matching bank offer.</li>
+      <li>Later: a card and UPI offer optimizer, quick-commerce basket compare, and a return and warranty tracker.</li>
+    </ul>
+    <div class="learn"><b>Why I'm building it:</b> it's the same playbook as my day job, pointed at a consumer problem. Start from the real user job, write down what a good answer looks like, automate it, and refuse to guess.</div>
+  </article>
+  <article class="cs">
+    <div class="tags">Python &middot; LLM agent &middot; 2026</div>
+    <h3>job-search-agent: an agent that finds roles worth applying to, and explains why</h3>
+    <p class="one">Built to run my own search for program, product and deployment roles. Instead of scanning dozens of career pages, I review one ranked shortlist.</p>
+    <div class="flow">
+      <div><b>Fetch</b>Greenhouse, Lever, Ashby APIs</div>
+      <div><b>Filter + score</b>1–5, with reasons</div>
+      <div><b>Track</b>dedupe into a sheet</div>
+      <div><b>Tailor</b>Claude drafts, then fact check</div>
+      <div><b>Human</b>reviews and applies</div>
+    </div>
+    <h4>Design decisions</h4>
+    <div class="decision"><b>Public ATS APIs, not scraping.</b>Stable JSON, no login, no terms-of-service risk, one request per company board.</div>
+    <div class="decision"><b>Rules before the LLM.</b>Scoring is cheap, deterministic and testable, and every point comes with a reason a person can audit.</div>
+    <div class="decision"><b>Every LLM draft is fact-checked.</b>The model only sees a fact bank; any number or claim not in it marks the draft "Needs review". Invented achievements are the main failure mode of AI-written applications.</div>
+    <div class="decision"><b>One broken source never stops a run.</b>Errors are collected and reported at the end while the rest of the list keeps going.</div>
+    <div class="learn"><b>Why it matters for the roles I want:</b> it's the Deccan AI screening pattern written as code: make the criteria explicit, automate them, and keep a human where judgement matters.</div>
+  </article>
 </section>
 
 <section id="work">
@@ -225,63 +283,6 @@ footer{padding:56px 0 64px;color:var(--muted);font-size:.9rem}
   </div>
 </section>
 
-<section id="build">
-  <h2>What I build</h2>
-  <p class="sub">Products I design, build and ship myself, toward forward deployed work.</p>
-  <article class="cs" style="border:2px solid var(--accent)">
-    <div class="tags">Flagship &middot; My AI startup &middot; Live, in progress</div>
-    <h3>DealSathi: one search, every store's price</h3>
-    <p class="one">An AI shopping friend for Indian shoppers. Type a product and it lines up the price of the same item at Amazon, Flipkart, Croma and Reliance Digital, cheapest first, with buying advice in plain words when you need it.</p>
-    <div class="cta" style="margin:0 0 20px"><a class="primary" href="https://dealsathi.vercel.app">Try it live</a><a href="https://github.com/AnkitGuptaiit/dealsathi">Code on GitHub</a></div>
-    <h4>The problem</h4>
-    <p>Before a big purchase, Indian shoppers check three to five apps and still can't tell what they'll really pay. Sticker prices differ by store, bank offers and coupons change daily, and sale events blur what a "discount" means. Existing tools show price charts and lists, then leave the decision to the shopper.</p>
-    <h4>Who it's for</h4>
-    <ul>
-      <li><b>The deal-hunting student</b> buying a first laptop or phone on a tight budget.</li>
-      <li><b>The young professional</b> with two or three cards and no time, who wants one answer.</li>
-      <li><b>The family buyer</b> choosing a TV or fridge, who needs trust more than specs.</li>
-    </ul>
-    <div class="flow">
-      <div><b>Type</b>a product</div>
-      <div><b>Extension</b>reads each store in your browser</div>
-      <div><b>Match</b>the same item across stores</div>
-      <div><b>Rank</b>cheapest first</div>
-      <div><b>Buy</b>one tap to the store</div>
-    </div>
-    <h4>Product decisions</h4>
-    <div class="decision"><b>Start chat-first, then put compare up front.</b>The first build was a chat assistant: ask in plain words ("best phone under &#8377;20k for camera") and get two to four picks, each with why it fits and one downside. Comparing one exact item across stores is the job people repeat most, so it now leads the page, with chat kept for buying advice.</div>
-    <div class="decision"><b>Read prices in the user's browser, not on a server.</b>Stores don't share prices with other websites, and scraping them from a server breaks their terms and gets blocked. A small extension reads the pages the shopper could open anyway, and nothing is sent to DealSathi's server. The cost is a two-minute install on desktop, so a Google Shopping fallback (via SerpApi) and the chat advice cover everyone else.</div>
-    <div class="decision"><b>Never show a price it didn't fetch.</b>A wrong price destroys trust faster than a missing one, so every price must come from a real result for that store.</div>
-    <div class="decision"><b>Stay free for shoppers.</b>Revenue comes from affiliate commission when someone buys through a store button. The shopper pays nothing extra, and the incentive stays the same as theirs: send them to the cheapest real price.</div>
-    <h4>How I'll know it works</h4>
-    <p>The plan sets the bar before launch: a fixed test set of shopping questions graded by a person for correct, current, in-budget answers; the share of searches that click out to a store; week-4 retention; and a north-star of total money users save. No numbers yet, as it's just launched.</p>
-    <h4>What's next</h4>
-    <ul>
-      <li>Real price after card offers, plus a buy-now-or-wait verdict and price-drop alerts.</li>
-      <li>Review summaries across stores, and saved cards so answers name the matching bank offer.</li>
-      <li>Later: a card and UPI offer optimizer, quick-commerce basket compare, and a return and warranty tracker.</li>
-    </ul>
-    <div class="learn"><b>Why I'm building it:</b> it's the same playbook as my day job, pointed at a consumer problem. Start from the real user job, write down what a good answer looks like, automate it, and refuse to guess.</div>
-  </article>
-  <article class="cs">
-    <div class="tags">Python &middot; LLM agent &middot; 2026</div>
-    <h3>job-search-agent: an agent that finds roles worth applying to, and explains why</h3>
-    <p class="one">Built to run my own search for program, product and deployment roles. Instead of scanning dozens of career pages, I review one ranked shortlist.</p>
-    <div class="flow">
-      <div><b>Fetch</b>Greenhouse, Lever, Ashby APIs</div>
-      <div><b>Filter + score</b>1–5, with reasons</div>
-      <div><b>Track</b>dedupe into a sheet</div>
-      <div><b>Tailor</b>Claude drafts, then fact check</div>
-      <div><b>Human</b>reviews and applies</div>
-    </div>
-    <h4>Design decisions</h4>
-    <div class="decision"><b>Public ATS APIs, not scraping.</b>Stable JSON, no login, no terms-of-service risk, one request per company board.</div>
-    <div class="decision"><b>Rules before the LLM.</b>Scoring is cheap, deterministic and testable, and every point comes with a reason a person can audit.</div>
-    <div class="decision"><b>Every LLM draft is fact-checked.</b>The model only sees a fact bank; any number or claim not in it marks the draft "Needs review". Invented achievements are the main failure mode of AI-written applications.</div>
-    <div class="decision"><b>One broken source never stops a run.</b>Errors are collected and reported at the end while the rest of the list keeps going.</div>
-    <div class="learn"><b>Why it matters for the roles I want:</b> it's the Deccan AI screening pattern written as code: make the criteria explicit, automate them, and keep a human where judgement matters.</div>
-  </article>
-</section>
 
 <section id="artifacts">
   <h2>Frameworks I reuse</h2>
